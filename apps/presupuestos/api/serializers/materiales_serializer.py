@@ -4,4 +4,4 @@ from apps.presupuestos.models.materiales import Materiales
 class MaterialesSerializer(serializers.ModelSerializer):
     class Meta:
         model = Materiales
-        fields = ["material", "cantidad", "precio", "unidad", "total"]
+        fields = ["material", "cantidad", "precio", "total"]

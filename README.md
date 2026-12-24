@@ -82,7 +82,7 @@ python manage.py migrate
 
 ### 6. Crear super usuario
 ```bash
-python manage.py creatersuperuser
+python manage.py createsuperuser
 ```
 ### 7. Levantar servidor
 ```bash

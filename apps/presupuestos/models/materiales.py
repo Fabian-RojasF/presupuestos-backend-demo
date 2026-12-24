@@ -1,10 +1,9 @@
 from django.db import models
-from apps.presupuestos.models.presupuesto import Presupuesto
+from apps.presupuestos.models.trabajos import Trabajo
 
 class Materiales(models.Model):
-    presupuesto = models.ForeignKey( Presupuesto, related_name= "materiales", on_delete= models.CASCADE)
+    trabajo = models.ForeignKey( Trabajo, related_name= "materiales", on_delete= models.CASCADE)
     material = models.CharField()
     cantidad = models.FloatField()
-    unidad = models.CharField()
     precio = models.IntegerField()
     total = models.IntegerField()
